@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cube Pets</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Cube Pets: a blocky island where every block you mine becomes a hopping pet"></canvas>
+
+<div id="hud">
+  <div id="pets-pill">
+    <span class="cube-icon" aria-hidden="true"></span>
+    <span class="pets-label">Pets following</span>
+    <span id="pet-count">0</span>
+  </div>
+  <div id="crosshair" aria-hidden="true"></div>
+  <div id="hint">WASD walk &middot; Space jump &middot; Left click mine &middot; Esc release mouse</div>
+</div>
+
+<div id="start" class="screen">
+  <h1>Cube Pets</h1>
+  <p class="tagline">Mine the island. Every block you dig becomes a friend that follows you home.</p>
+  <ul class="controls">
+    <li><b>W A S D</b> walk around</li>
+    <li><b>Mouse</b> look around</li>
+    <li><b>Space</b> jump</li>
+    <li><b>Left click</b> mine the block you are aiming at</li>
+  </ul>
+  <p class="twist">Nothing you mine is lost: each block shrinks into a hopping cube pet and trails behind you.</p>
+  <button id="play" type="button">Click to play</button>
+</div>
+
+<script src="./src/config.js"></script>
+<script src="./src/world.js"></script>
+<script src="./src/pick.js"></script>
+<script src="./src/player.js"></script>
+<script src="./src/pets.js"></script>
+<script src="./src/input.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
